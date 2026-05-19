@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anandra Karya Cipta - Kontraktor & Arsitektur Premium</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#f59e0b', // Amber/Gold accent
+                            600: '#d97706',
+                            700: '#b45309',
+                            900: '#78350f',
+                        },
+                        dark: {
+                            100: '#f3f4f6',
+                            800: '#1f2937',
+                            900: '#111827',
+                            950: '#0b0f19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-heading { font-family: 'Montserrat', sans-serif; }
+        .glassmorphism {
+            background: rgba(11, 15, 25, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px rgba(255, 255, 255, 0.08) solid;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-dark-950 text-gray-100 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-50 glassmorphism transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center gap-3">
+                    <div class="bg-gradient-to-tr from-brand-500 to-brand-700 p-2.5 rounded-xl shadow-lg shadow-brand-500/20">
+                        <i class="fa-solid fa-helmet-safety text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-lg tracking-wider block text-white leading-none">ANANDRA KARYA</span>
+                        <span class="text-[10px] text-brand-500 uppercase tracking-widest font-semibold block mt-1">Premium Contractor</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#hero" class="text-sm font-medium hover:text-brand-500 transition-colors duration-200">Beranda</a>
+                    <a href="#tentang" class="text-sm font-medium hover:text-brand-500 transition-colors duration-200">Tentang Kami</a>
+                    <a href="#layanan" class="text-sm font-medium hover:text-brand-500 transition-colors duration-200">Layanan</a>
+                    <a href="#portofolio" class="text-sm font-medium hover:text-brand-500 transition-colors duration-200">Portofolio</a>
+                    <a href="#kalkulator" class="text-sm font-medium hover:text-brand-500 transition-colors duration-200">Kalkulator Biaya</a>
+                </div>
+
+                <!-- Action Button -->
+                <div class="hidden md:block">
+                    <a href="#kontak" class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-semibold py-3 px-6 rounded-xl transition duration-300 shadow-lg shadow-brand-500/20 transform hover:-translate-y-0.5 text-sm">
+                        Konsultasi Gratis <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-gray-800/50">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div class="hidden md:hidden bg-dark-900 border-t border-white/5 px-4 pt-4 pb-6 space-y-3" id="mobile-menu">
+            <a href="#hero" class="block py-2.5 px-4 rounded-xl text-base font-medium hover:bg-gray-800 hover:text-brand-500 transition-all">Beranda</a>
+            <a href="#tentang" class="block py-2.5 px-4 rounded-xl text-base font-medium hover:bg-gray-800 hover:text-brand-500 transition-all">Tentang Kami</a>
+            <a href="#layanan" class="block py-2.5 px-4 rounded-xl text-base font-medium hover:bg-gray-800 hover:text-brand-500 transition-all">Layanan</a>
+            <a href="#portofolio" class="block py-2.5 px-4 rounded-xl text-base font-medium hover:bg-gray-800 hover:text-brand-500 transition-all">Portofolio</a>
+            <a href="#kalkulator" class="block py-2.5 px-4 rounded-xl text-base font-medium hover:bg-gray-800 hover:text-brand-500 transition-all">Kalkulator Biaya</a>
+            <a href="#kontak" class="block text-center bg-gradient-to-r from-brand-500 to-brand-600 text-white font-semibold py-3 px-6 rounded-xl shadow-lg">Konsultasi Gratis</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Rumah dari luar image -->
+            <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/10fc5ca3-9623-4eed-8bd3-088610a0c6ef.jpeg" alt="Exterior Premium House" class="w-full h-full object-cover brightness-[0.22]">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/50 to-transparent"></div>
+        </div>
+
+        <!-- Glowing Accent -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-500/10 rounded-full filter blur-[100px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-700/10 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-16 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-brand-500/10 border border-brand-500/30 text-brand-500 rounded-full text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-award"></i> Kontraktor Premium Terpercaya
+                    </span>
+                    <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white leading-tight">
+                        Wujudkan Hunian <span class="text-gradient">Premium Anda</span> Bersama Kami
+                    </h1>
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        PT Anandra Karya Cipta berkomitmen menghadirkan jasa konstruksi bangunan baru, renovasi modern, perancangan arsitektur, dan interior artistik dengan kualitas bahan premium & pengerjaan presisi tinggi.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#portofolio" class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-semibold py-4 px-8 rounded-xl shadow-xl shadow-brand-500/25 transition duration-300 transform hover:-translate-y-0.5 text-center">
+                            Lihat Galeri Karya
+                        </a>
+                        <a href="#kalkulator" class="bg-gray-800/80 hover:bg-gray-700/80 border border-white/10 text-white font-semibold py-4 px-8 rounded-xl transition duration-300 text-center flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator text-brand-500"></i> Kalkulator Estimasi Biaya
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Stats on Hero -->
+                    <div class="grid grid-cols-3 gap-4 pt-10 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <span class="block font-heading font-bold text-2xl sm:text-3xl text-white">100%</span>
+                            <span class="text-xs sm:text-sm text-gray-400">Transparan & Bergaransi</span>
+                        </div>
+                        <div>
+                            <span class="block font-heading font-bold text-2xl sm:text-3xl text-white">Bahan</span>
+                            <span class="text-xs sm:text-sm text-gray-400">Standar SNI Unggulan</span>
+                        </div>
+                        <div>
+                            <span class="block font-heading font-bold text-2xl sm:text-3xl text-white">Tepat</span>
+                            <span class="text-xs sm:text-sm text-gray-400">Waktu & Sesuai RAB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Project Showcase (Replaced Hero Form) -->
+                <div class="lg:col-span-5 relative mt-8 lg:mt-0">
+                    <div class="absolute inset-0 bg-brand-500/5 rounded-2xl filter blur-xl"></div>
+                    <div class="relative glassmorphism p-6 rounded-2xl border border-white/10 shadow-2xl space-y-5">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-brand-500 uppercase tracking-widest flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Sorotan Proyek Aktif
+                            </span>
+                            <span class="text-[10px] bg-white/5 border border-white/10 text-gray-300 px-2.5 py-1 rounded-full font-semibold">
+                                Tahap Konstruksi Utama
+                            </span>
+                        </div>
+                        
+                        <div class="relative rounded-xl overflow-hidden aspect-[16/10] group">
+                            <!-- Premium House Minimalist Image -->
+                            <img src="https://i0.wp.com/archimaxindonesia.com/wp-content/uploads/2024/08/Tips-Membangun-Rumah-Minimalis-Modern-dengan-Budget-Terbatas.webp" alt="Villa Minimalis Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
+                            <div class="absolute bottom-3 left-3 right-3 flex justify-between items-end">
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Anandra Modern Residence</h4>
+                                    <p class="text-gray-300 text-[10px]"><i class="fa-solid fa-location-dot text-brand-500 mr-1"></i> Area Jabodetabek</p>
+                                </div>
+                                <span class="bg-brand-500 text-white text-[10px] font-bold px-2 py-1 rounded-lg">Residensial</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs font-medium">
+                                <span class="text-gray-400">Progres Aktual Konstruksi</span>
+                                <span class="text-brand-500 font-bold">92%</span>
+                            </div>
+                            <div class="w-full bg-gray-950 h-2 rounded-full overflow-hidden border border-white/5">
+                                <div class="bg-gradient-to-r from-brand-500 to-amber-600 h-full rounded-full" style="width: 92%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 pt-2 border-t border-white/5 text-[11px] text-gray-400">
+                            <div class="flex items-center gap-2 bg-white/5 p-2 rounded-lg">
+                                <i class="fa-solid fa-user-shield text-brand-500"></i>
+                                <div>
+                                    <span class="block text-white font-bold">Supervisi Ahli</span>
+                                    <span>Tiap Tahapan</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 bg-white/5 p-2 rounded-lg">
+                                <i class="fa-solid fa-shield-halved text-brand-500"></i>
+                                <div>
+                                    <span class="block text-white font-bold">Asuransi K3</span>
+                                    <span>Pekerja Terjamin</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#portofolio" class="block text-center w-full bg-white/5 hover:bg-white/10 text-white border border-white/10 font-semibold py-2.5 rounded-xl transition duration-300 text-xs">
+                            Lihat Semua Portofolio Pembangunan
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang" class="py-24 bg-dark-900/50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Section: Premium Showcase Images with User Assets -->
+                <div class="lg:col-span-6 grid grid-cols-12 gap-4 relative">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-500/10 rounded-full filter blur-2xl pointer-events-none"></div>
+                    
+                    <!-- Img 1: Real Interior / Architecture image -->
+                    <div class="col-span-8 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/431fd4e2-71e3-4acd-80f3-9007e42e5fb1.jpeg" alt="Architecture & Structure" class="w-full h-80 object-cover">
+                    </div>
+                    <!-- Img 2: Arsitag interior cover -->
+                    <div class="col-span-4 rounded-2xl overflow-hidden shadow-2xl relative mt-12 transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://storage.googleapis.com/arsitagx-master-article/article-photo/1224/isi-rumah-minimalis-cover.jpeg" alt="Minimalist Interior" class="w-full h-48 object-cover">
+                    </div>
+                    <!-- Img 3: Maps derived visual or building construction -->
+                    <div class="col-span-4 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEHqX3Nf6T6p2BrDGJvqorEX5NfiKNGQPNN7MiaWB_Gpec3EFGDlXZPVAwJS9lT8JTEnjF28xCVYO1pkx3TWYfynFfmwerY8W4aNJ-0OFE1HPk3Yxwm4zcVfNDn5Fpd9qfUIJgN=w1000" alt="Completed Structure" class="w-full h-48 object-cover">
+                    </div>
+                    <!-- Img 4: Gedung bertingkat -->
+                    <div class="col-span-8 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-300">
+                        <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/29df1794-c51a-4222-af42-dfc8c886abd8.jpeg" alt="High-rise building structure" class="w-full h-48 object-cover">
+                    </div>
+                </div>
+
+                <!-- Right Section: Company Description & Features -->
+                <div class="lg:col-span-6 space-y-8">
+                    <div class="space-y-3">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">SIAPA KAMI</span>
+                        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">
+                            PT Anandra Karya Cipta <br><span class="text-gradient">Konstruksi Profesional & Jujur</span>
+                        </h2>
+                        <div class="w-20 h-1.5 bg-brand-500 rounded-full"></div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
+                        Kami adalah jasa kontraktor berpengalaman yang berfokus pada pembangunan rumah tinggal mewah, ruko komersial, gedung perkantoran, renovasi fungsional, dan desain arsitektur interior estetik. Setiap proyek kami laksanakan dengan transparansi penuh tanpa ada biaya siluman, bergaransi resmi, dan didukung tenaga ahli bersertifikasi.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <!-- Feature 1 -->
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-gray-900/50 border border-white/5 hover:border-brand-500/20 transition duration-300">
+                            <div class="bg-brand-500/10 p-3 rounded-lg text-brand-500 mt-1">
+                                <i class="fa-solid fa-file-invoice-dollar text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Transparansi Rencana Anggaran (RAB)</h4>
+                                <p class="text-xs sm:text-sm text-gray-400">RAB dibuat sangat detail per item pekerjaan dengan spesifikasi merk material yang jelas demi menjaga kejujuran kerja.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-gray-900/50 border border-white/5 hover:border-brand-500/20 transition duration-300">
+                            <div class="bg-brand-500/10 p-3 rounded-lg text-brand-500 mt-1">
+                                <i class="fa-solid fa-stamp text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Bergaransi Resmi Tertulis</h4>
+                                <p class="text-xs sm:text-sm text-gray-400">Jaminan garansi kebocoran, instalasi pipa listrik (ME), serta kekuatan struktur bangunan tertuang legal di dokumen SPK.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-gray-900/50 border border-white/5 hover:border-brand-500/20 transition duration-300">
+                            <div class="bg-brand-500/10 p-3 rounded-lg text-brand-500 mt-1">
+                                <i class="fa-solid fa-laptop-house text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Visualisasi Desain 3D Sempurna</h4>
+                                <p class="text-xs sm:text-sm text-gray-400">Dapatkan kemudahan melihat visual bentuk bangunan impian Anda dalam layout rendering 3D fotorealistik sebelum tahap pondasi dimulai.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Section -->
+    <section id="layanan" class="py-24 relative overflow-hidden">
+        <div class="absolute top-1/2 right-0 w-80 h-80 bg-brand-500/5 rounded-full filter blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">LAYANAN UTAMA KAMI</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">Solusi Konstruksi Terintegrasi</h2>
+                <div class="w-20 h-1.5 bg-brand-500 rounded-full mx-auto"></div>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Dari perencanaan sketsa awal hingga serah terima kunci bangunan, kami menyediakan keahlian spesialisasi lengkap.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1: Civil Construction -->
+                <div class="group bg-dark-900 border border-white/5 rounded-2xl p-6 transition-all duration-300 hover:border-brand-500/30 hover:-translate-y-2 hover:shadow-xl hover:shadow-brand-500/5 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 duration-300">
+                        <i class="fa-solid fa-house-chimney-window text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-3 group-hover:text-brand-500 transition-colors">Bangun Rumah Baru</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Pembangunan rumah tinggal modern, minimalis, klasik, villa eksklusif dengan struktur kokoh berstandar SNI.
+                    </p>
+                    <ul class="space-y-2 border-t border-white/5 pt-4 text-xs text-gray-400">
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Rumah 2 & 3 Lantai</li>
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Pengecoran Beton Kokoh</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Commercial Buildings -->
+                <div class="group bg-dark-900 border border-white/5 rounded-2xl p-6 transition-all duration-300 hover:border-brand-500/30 hover:-translate-y-2 hover:shadow-xl hover:shadow-brand-500/5 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 duration-300">
+                        <i class="fa-solid fa-building text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-3 group-hover:text-brand-500 transition-colors">Bangunan Komersial</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Konstruksi dan pengerjaan ruko modern, kafe industrial, kantor komersial, kos-kosan premium, dan pusat usaha lainnya.
+                    </p>
+                    <ul class="space-y-2 border-t border-white/5 pt-4 text-xs text-gray-400">
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Struktur Baja & Beton</li>
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Tata Ruang Efektif</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Architecture & 3D Design -->
+                <div class="group bg-dark-900 border border-white/5 rounded-2xl p-6 transition-all duration-300 hover:border-brand-500/30 hover:-translate-y-2 hover:shadow-xl hover:shadow-brand-500/5 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 duration-300">
+                        <i class="fa-solid fa-compass-drafting text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-3 group-hover:text-brand-500 transition-colors">Arsitektur & 3D Render</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Jasa gambar kerja lengkap, layout tata ruang fungsional, serta visualisasi rendering fasad 3D yang megah.
+                    </p>
+                    <ul class="space-y-2 border-t border-white/5 pt-4 text-xs text-gray-400">
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Gambar Kerja IMB (PBG)</li>
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Desain Arsitek Bersertifikat</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Renovation & Interior -->
+                <div class="group bg-dark-900 border border-white/5 rounded-2xl p-6 transition-all duration-300 hover:border-brand-500/30 hover:-translate-y-2 hover:shadow-xl hover:shadow-brand-500/5 flex flex-col h-full">
+                    <div class="w-14 h-14 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 duration-300">
+                        <i class="fa-solid fa-couch text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-3 group-hover:text-brand-500 transition-colors">Interior & Renovasi</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Solusi renovasi total/sebagian, perbaikan konstruksi, pengerjaan plafon, lantai, partisi, serta custom kitchen set modern.
+                    </p>
+                    <ul class="space-y-2 border-t border-white/5 pt-4 text-xs text-gray-400">
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Custom Cabinet & Wardrobe</li>
+                        <li><i class="fa-solid fa-check text-brand-500 mr-2"></i> Peremajaan Estetika Ruang</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio Section -->
+    <section id="portofolio" class="py-24 bg-dark-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div class="space-y-4">
+                    <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">PORTFOLIO TERBARU</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">Bukti Kualitas Karya Kami</h2>
+                    <div class="w-20 h-1.5 bg-brand-500 rounded-full"></div>
+                </div>
+                
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap gap-2 bg-gray-950 p-1.5 rounded-xl border border-white/5 self-start">
+                    <button onclick="filterPortfolio('semua')" class="portfolio-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition duration-300 bg-brand-500 text-white" data-target="semua">
+                        Semua Proyek
+                    </button>
+                    <button onclick="filterPortfolio('residensial')" class="portfolio-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition duration-300 text-gray-400 hover:text-white" data-target="residensial">
+                        Residensial
+                    </button>
+                    <button onclick="filterPortfolio('komersial')" class="portfolio-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition duration-300 text-gray-400 hover:text-white" data-target="komersial">
+                        Komersial
+                    </button>
+                    <button onclick="filterPortfolio('arsitektur')" class="portfolio-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition duration-300 text-gray-400 hover:text-white" data-target="arsitektur">
+                        Arsitektur/Interior
+                    </button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid with User Specified Images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                
+                <!-- Project 1 (Residensial) - Rumah dari luar image -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="residensial">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/10fc5ca3-9623-4eed-8bd3-088610a0c6ef.jpeg" alt="Villa Modern Minimalis" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Residensial</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> Kebayoran Baru, Jakarta</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Anandra Heritage House</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Konstruksi hunian modern tropis 3 lantai dengan tata fasad mewah, mengutamakan pencahayaan alami & struktur kokoh.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">520 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">9 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Arsitektur/Interior) - Arsitag Cover Image -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="arsitektur">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://storage.googleapis.com/arsitagx-master-article/article-photo/1224/isi-rumah-minimalis-cover.jpeg" alt="Minimalist Living Interior" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Arsitektur/Interior</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> Gading Serpong, Tangerang</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Modern Minimalist Living Room</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Pengerjaan tata dekorasi interior minimalis fungsional, perpaduan warna hangat, lighting drop-ceiling & panel marmer.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">110 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">2 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 (Komersial) - Gedung bertingkat image -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="komersial">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/29df1794-c51a-4222-af42-dfc8c886abd8.jpeg" alt="Mid-Rise Commercial Office" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Komersial</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> TB Simatupang, Jakarta</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Anandra Mid-Rise Business Plaza</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Pembangunan gedung perkantoran 5 lantai dengan kaca tempered panel reflektif hemat energi & penguatan bore pile.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">1450 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">14 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 (Residensial) - Archimax Webp image -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="residensial">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://i0.wp.com/archimaxindonesia.com/wp-content/uploads/2024/08/Tips-Membangun-Rumah-Minimalis-Modern-dengan-Budget-Terbatas.webp" alt="Minimalist House Budget Solution" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Residensial</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> Bekasi, Jawa Barat</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Modern Minimalist Compact House</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Contoh pembangunan rumah minimalis modern 2 lantai dengan pemanfaatan ruang (space-saving) efisien budget terjangkau.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">185 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">6 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 (Residensial) - Real Structure image -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="residensial">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://eyelhdbiokbwbzznqmlf.supabase.co/storage/v1/object/public/Kontraktor/431fd4e2-71e3-4acd-80f3-9007e42e5fb1.jpeg" alt="Luxurious Mansion Structure" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Residensial</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> Pondok Indah, Jakarta</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Anandra Signature Mansion</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Pembangunan mansion klasik modern megah, mencakup landscape kolam renang outdoor, dak keramik import & sistem smarthome.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">820 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">11 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 (Arsitektur) - Custom Maps derived visual or building construction -->
+                <div class="portfolio-item group bg-dark-900 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300" data-category="arsitektur">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEHqX3Nf6T6p2BrDGJvqorEX5NfiKNGQPNN7MiaWB_Gpec3EFGDlXZPVAwJS9lT8JTEnjF28xCVYO1pkx3TWYfynFfmwerY8W4aNJ-0OFE1HPk3Yxwm4zcVfNDn5Fpd9qfUIJgN=w1000" alt="Completed Residential Interior" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-90"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">Arsitektur/Interior</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-500 font-semibold uppercase tracking-wider block mb-2"><i class="fa-solid fa-location-dot mr-1"></i> Depok, Jawa Barat</span>
+                        <h3 class="font-heading font-bold text-lg text-white mb-2">Elegant Wooden Kitchen & Cabinet</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 mb-4 leading-relaxed">Kombinasi kitchen set kayu jati solid, solid surface putih, dan integrasi peralatan elektronik rapi & estetis.</p>
+                        <div class="flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-xs text-gray-500">Luas: <strong class="text-gray-300">65 m²</strong></span>
+                            <span class="text-xs text-gray-500">Durasi: <strong class="text-gray-300">1.5 Bulan</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kalkulator Biaya Konstruksi (Interactive Feature) -->
+    <section id="kalkulator" class="py-24 relative overflow-hidden">
+        <div class="absolute top-1/3 left-0 w-96 h-96 bg-brand-500/5 rounded-full filter blur-[150px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">HITUNG ANGGARAN</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">Kalkulator Estimasi Biaya</h2>
+                <div class="w-20 h-1.5 bg-brand-500 rounded-full mx-auto"></div>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Dapatkan gambaran awal rincian biaya pembangunan proyek Anda dalam hitungan detik secara otomatis.
+                </p>
+            </div>
+
+            <!-- Calculator Layout Card -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-dark-900 border border-white/10 p-8 sm:p-12 rounded-3xl shadow-2xl">
+                <!-- Inputs Section (Left) -->
+                <div class="lg:col-span-7 space-y-8">
+                    <h3 class="font-heading font-bold text-xl text-white border-b border-white/5 pb-4"><i class="fa-solid fa-sliders text-brand-500 mr-2"></i> Konfigurasi Detail Bangunan</h3>
+                    
+                    <!-- 1. Tipe Proyek -->
+                    <div class="space-y-3">
+                        <label class="block text-sm font-semibold text-gray-300">1. Pilih Kategori Proyek</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <label class="relative flex flex-col p-4 rounded-xl border border-white/10 hover:border-brand-500/50 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="project_type" value="baru" checked class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <i class="fa-solid fa-hotel text-2xl text-brand-500 mb-2"></i>
+                                <span class="font-bold text-sm text-white">Bangun Baru</span>
+                                <span class="text-xs text-gray-500 mt-1">Struktur + Finishing</span>
+                            </label>
+                            
+                            <label class="relative flex flex-col p-4 rounded-xl border border-white/10 hover:border-brand-500/50 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="project_type" value="renovasi" class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <i class="fa-solid fa-hammer text-2xl text-brand-500 mb-2"></i>
+                                <span class="font-bold text-sm text-white">Renovasi</span>
+                                <span class="text-xs text-gray-500 mt-1">Perubahan Struktur</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 rounded-xl border border-white/10 hover:border-brand-500/50 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="project_type" value="interior" class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <i class="fa-solid fa-couch text-2xl text-brand-500 mb-2"></i>
+                                <span class="font-bold text-sm text-white">Interior Saja</span>
+                                <span class="text-xs text-gray-500 mt-1">Furniture & Fit-out</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 2. Kualitas Material -->
+                    <div class="space-y-3">
+                        <label class="block text-sm font-semibold text-gray-300">2. Kelas Kualitas Material</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <label class="relative flex flex-col p-4 rounded-xl border border-white/10 hover:border-brand-500/50 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="material_quality" value="standar" checked class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <span class="font-bold text-sm text-white">Standar</span>
+                                <span class="text-xs text-gray-500 mt-1">Semen Tiga Roda, Keramik Milan 40x40, Cat Dulux Standar</span>
+                            </label>
+                            
+                            <label class="relative flex flex-col p-4 rounded-xl border border-brand-500/40 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="material_quality" value="premium" class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <span class="font-bold text-sm text-brand-500">Premium</span>
+                                <span class="text-xs text-gray-500 mt-1">Semen Gresik, Granit 60x60, Sanitair Toto, Cat Jotun</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 rounded-xl border border-white/10 hover:border-brand-500/50 cursor-pointer transition bg-gray-950/50">
+                                <input type="radio" name="material_quality" value="luxury" class="absolute right-4 top-4 accent-brand-500" onchange="calculateCost()">
+                                <span class="font-bold text-sm text-white">Luxury</span>
+                                <span class="text-xs text-gray-500 mt-1">Marmer Import, Kusen Alumunium YKK, Sanitair Grohe, Custom Smart Home</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 3. Luas Bangunan & Jumlah Lantai -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <label class="text-sm font-semibold text-gray-300">3. Luas Bangunan (m²)</label>
+                                <span class="bg-brand-500/10 text-brand-500 text-xs font-bold px-3 py-1 rounded-full" id="area-val-badge">100 m²</span>
+                            </div>
+                            <input type="range" id="building-area" min="30" max="1000" step="5" value="100" class="w-full h-2 bg-gray-950 rounded-lg appearance-none cursor-pointer accent-brand-500" oninput="updateAreaText(this.value)">
+                            <div class="flex justify-between text-[10px] text-gray-500">
+                                <span>30 m²</span>
+                                <span>500 m²</span>
+                                <span>1000 m²</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <label class="block text-sm font-semibold text-gray-300">4. Jumlah Lantai</label>
+                            <select id="building-floors" class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition" onchange="calculateCost()">
+                                <option value="1">1 Lantai</option>
+                                <option value="2" selected>2 Lantai</option>
+                                <option value="3">3 Lantai</option>
+                                <option value="4">4 Lantai</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Outputs Section (Right) -->
+                <div class="lg:col-span-5 bg-gray-950/80 border border-white/10 p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <h4 class="font-heading font-bold text-base text-gray-300 uppercase tracking-wider">Hasil Estimasi Kasar</h4>
+                        
+                        <div>
+                            <span class="text-xs text-gray-500 block mb-1">Total Estimasi Biaya</span>
+                            <span class="text-3xl sm:text-4xl font-heading font-extrabold text-brand-500 tracking-tight" id="total-cost-display">Rp 450.000.000</span>
+                        </div>
+
+                        <div class="space-y-3 border-t border-white/5 pt-6">
+                            <span class="text-xs text-gray-400 block font-semibold uppercase tracking-wide">Breakdown Perkiraan Konstruksi</span>
+                            
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-gray-400">Pondasi & Struktur (40%)</span>
+                                    <span class="text-white font-semibold" id="structure-cost-display">Rp 180.000.000</span>
+                                </div>
+                                <div class="w-full bg-gray-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-brand-500 h-full w-[40%]"></div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-gray-400">Dinding & Finishing (35%)</span>
+                                    <span class="text-white font-semibold" id="finishing-cost-display">Rp 157.500.000</span>
+                                </div>
+                                <div class="w-full bg-gray-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-amber-600 h-full w-[35%]"></div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-gray-400">Instalasi ME & Sanitasi (15%)</span>
+                                    <span class="text-white font-semibold" id="me-cost-display">Rp 67.500.000</span>
+                                </div>
+                                <div class="w-full bg-gray-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-yellow-500 h-full w-[15%]"></div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs">
+                                    <span class="text-gray-400">Manajemen & Jasa Desain (10%)</span>
+                                    <span class="text-white font-semibold" id="design-cost-display">Rp 45.000.000</span>
+                                </div>
+                                <div class="w-full bg-gray-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-orange-700 h-full w-[10%]"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-brand-500/5 border border-brand-500/10 p-4 rounded-xl text-xs text-gray-400 flex items-start gap-2">
+                            <i class="fa-solid fa-circle-info text-brand-500 mt-0.5"></i>
+                            <span>Biaya di atas hanyalah estimasi awal. Harga riil dapat disesuaikan kembali sesuai denah lokasi & negosiasi bahan bangunan.</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="#kontak" class="block w-full text-center bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-bold py-4 rounded-xl transition duration-300 shadow-lg shadow-brand-500/10 text-sm">
+                            Konsultasi RAB Rinci Gratis
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Alasan Memilih Kami & Testimoni -->
+    <section class="py-24 bg-dark-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Details -->
+                <div class="lg:col-span-4 space-y-6">
+                    <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">TESTIMONI KLIEN</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">Apa Kata Mereka?</h2>
+                    <div class="w-20 h-1.5 bg-brand-500 rounded-full"></div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Kami sangat bangga dipercaya oleh ratusan pemilik rumah & bisnis di Indonesia untuk merealisasikan bangunan impian yang kokoh & estetik.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="bg-gray-900 border border-white/10 p-4 rounded-xl flex items-center gap-3">
+                            <i class="fa-solid fa-star text-brand-500 text-xl"></i>
+                            <div>
+                                <strong class="block text-white text-sm">4.9 / 5.0</strong>
+                                <span class="text-xs text-gray-500">Google Review</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Cards (Testimonials Grid) -->
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Testi 1 -->
+                    <div class="bg-dark-900 border border-white/5 p-6 rounded-2xl shadow-lg relative space-y-4 hover:border-brand-500/30 transition duration-300">
+                        <i class="fa-solid fa-quote-right absolute top-6 right-6 text-brand-500/10 text-4xl"></i>
+                        <div class="flex gap-1 text-xs text-brand-500">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-300 italic leading-relaxed">
+                            "Sangat merekomendasikan PT Anandra Karya Cipta! Manajemen pengawasan hariannya sangat disiplin. Setiap progress dilaporkan rapi, tidak ada biaya siluman aneh di luar perjanjian RAB awal."
+                        </p>
+                        <div class="flex items-center gap-3 border-t border-white/5 pt-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-500/20 text-brand-500 font-bold flex items-center justify-center text-xs">
+                                AH
+                            </div>
+                            <div>
+                                <strong class="block text-sm text-white">Agung Hermawan</strong>
+                                <span class="text-[10px] text-gray-500">Pemilik Rumah Minimalis, Jakarta</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testi 2 -->
+                    <div class="bg-dark-900 border border-white/5 p-6 rounded-2xl shadow-lg relative space-y-4 hover:border-brand-500/30 transition duration-300">
+                        <i class="fa-solid fa-quote-right absolute top-6 right-6 text-brand-500/10 text-4xl"></i>
+                        <div class="flex gap-1 text-xs text-brand-500">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-300 italic leading-relaxed">
+                            "Desain pengerjaan interior living room kami ditangani rapi sekali oleh tim Anandra. Sesuai dengan rendering 3D komputer yang disepakati di awal. Pekerja lapangannya profesional & tertib."
+                        </p>
+                        <div class="flex items-center gap-3 border-t border-white/5 pt-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-500/20 text-brand-500 font-bold flex items-center justify-center text-xs">
+                                CL
+                            </div>
+                            <div>
+                                <strong class="block text-sm text-white">Clara Larasati</strong>
+                                <span class="text-[10px] text-gray-500">Pemilik Cafe Modern, Tangerang</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="py-24 relative overflow-hidden">
+        <!-- Glowing Ambient -->
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-brand-500/10 rounded-full filter blur-[150px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold text-brand-500 uppercase tracking-widest block">HUBUNGI KAMI</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">Mulai Proyek Impian Anda</h2>
+                <div class="w-20 h-1.5 bg-brand-500 rounded-full mx-auto"></div>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Apakah Anda ingin membangun rumah baru, ruko, kantor, atau renovasi total? Konsultasikan ide Anda bersama kami.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Info Grid (Left) -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="glassmorphism p-8 rounded-2xl border border-white/10 space-y-6">
+                        <h3 class="font-heading font-bold text-lg text-white">Kantor Pusat Kami</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Kunjungi kantor perwakilan atau hubungi layanan digital kami untuk berdiskusi tatap muka dengan arsitek dan tim estimator kami.
+                        </p>
+
+                        <div class="space-y-4 pt-4 border-t border-white/5">
+                            <!-- Alamat -->
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-500/10 p-2.5 rounded-lg text-brand-500 mt-1">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="text-sm">
+                                    <strong class="block text-white mb-0.5">Alamat Kantor</strong>
+                                    <span class="text-gray-400">PT Anandra Karya Cipta, Depok & Area Jabodetabek</span>
+                                </div>
+                            </div>
+
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/6285179944243" target="_blank" class="flex items-start gap-4 hover:opacity-80 transition">
+                                <div class="bg-brand-500/10 p-2.5 rounded-lg text-brand-500 mt-1">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="text-sm">
+                                    <strong class="block text-white mb-0.5">WhatsApp / Telepon</strong>
+                                    <span class="text-gray-400">0851-7994-4243</span>
+                                </div>
+                            </a>
+
+                            <!-- Email -->
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-500/10 p-2.5 rounded-lg text-brand-500 mt-1">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="text-sm">
+                                    <strong class="block text-white mb-0.5">Email Penawaran</strong>
+                                    <span class="text-gray-400">anandra.karya.cipta@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map/Visual Element Integration with Google Maps Link -->
+                    <div class="rounded-2xl overflow-hidden border border-white/10 h-56 relative group">
+                        <div class="absolute inset-0 bg-slate-900 flex flex-col items-center justify-center p-6 text-center">
+                            <i class="fa-solid fa-map-location-dot text-4xl text-brand-500 mb-3 group-hover:scale-110 transition duration-300"></i>
+                            <span class="font-bold text-sm text-white mb-1">PT Anandra Karya Cipta</span>
+                            <span class="text-xs text-gray-500">Klik tombol di bawah untuk petunjuk arah navigasi Google Maps resmi</span>
+                            <a href="https://maps.app.goo.gl/aFaSbRRwfqXqi43q7" target="_blank" class="mt-4 bg-brand-500 hover:bg-brand-600 text-[11px] font-bold text-white py-2 px-5 rounded-lg shadow-lg shadow-brand-500/20 transition-all">
+                                Buka Petunjuk Lokasi <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-[9px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Section (Right) with Web3Forms & custom styling -->
+                <div class="lg:col-span-7 bg-dark-900 border border-white/5 p-8 sm:p-10 rounded-2xl relative">
+                    <div id="form-loading-overlay" class="absolute inset-0 bg-dark-950/90 rounded-2xl z-20 flex flex-col items-center justify-center space-y-4 hidden">
+                        <i class="fa-solid fa-circle-notch fa-spin text-4xl text-brand-500"></i>
+                        <span class="text-sm text-gray-300">Sedang mengirimkan formulir Anda...</span>
+                    </div>
+
+                    <h3 class="font-heading font-bold text-xl text-white mb-6">Kirim Rincian Proyek Anda</h3>
+                    
+                    <form id="contact-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <!-- Web3Forms Config Key -->
+                        <input type="hidden" name="access_key" value="45cd835d-7257-4d26-bb31-8d5fd80c7793">
+                        <input type="hidden" name="subject" value="Konsultasi Baru dari Website Anandra Kontraktor">
+                        <input type="hidden" name="from_name" value="Anandra Kontraktor Portal">
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">Nama Anda</label>
+                                <input type="text" name="name" id="contact-name" required class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition" placeholder="Contoh: Rian Wijaya">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">No. WhatsApp/HP</label>
+                                <input type="tel" name="phone" id="contact-phone" required class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition" placeholder="Contoh: 0851xxxxxxxx">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">Pekerjaan</label>
+                                <select name="service_type" id="contact-service" class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition">
+                                    <option value="Bangun Rumah Baru">Bangun Rumah Baru</option>
+                                    <option value="Bangun Ruko / Gedung">Bangun Ruko / Gedung</option>
+                                    <option value="Renovasi Bangunan">Renovasi Bangunan</option>
+                                    <option value="Desain Arsitektur Saja">Desain Arsitektur Saja</option>
+                                    <option value="Interior Fit-Out">Interior Fit-Out</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">Estimasi Budget Anda</label>
+                                <select name="budget_range" id="contact-budget" class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-500 transition">
+                                    <option value="< 150 Juta">&lt; 150 Juta Rupiah</option>
+                                    <option value="150 Juta - 500 Juta">150 Juta - 500 Juta Rupiah</option>
+                                    <option value="500 Juta - 1 Milyar">500 Juta - 1 Milyar Rupiah</option>
+                                    <option value="> 1 Milyar">&gt; 1 Milyar Rupiah</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1.5">Deskripsi Singkat Rencana Pembangunan</label>
+                            <textarea name="project_description" id="contact-message" rows="4" required class="w-full bg-gray-950/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition" placeholder="Contoh: Ingin membangun rumah tinggal 2 lantai seluas 150m2 dengan konsep arsitektur minimalis..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-bold py-4 rounded-xl transition duration-300 shadow-xl shadow-brand-500/20 text-sm">
+                            Kirim Formulir Konsultasi <i class="fa-solid fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 border-t border-white/5 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-12">
+                <!-- Branding -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-gradient-to-tr from-brand-500 to-brand-700 p-2 rounded-xl">
+                            <i class="fa-solid fa-helmet-safety text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-lg tracking-wider block text-white leading-none">ANANDRA KARYA</span>
+                            <span class="text-[10px] text-brand-500 uppercase tracking-widest font-semibold block mt-1">Premium Contractor</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-sm">
+                        PT Anandra Karya Cipta menghadirkan layanan konstruksi bermutu tinggi di Indonesia dengan mengutamakan ketepatan waktu, kejujuran anggaran, material berkualitas, serta garansi resmi berstempel basah.
+                    </p>
+                    <!-- Social Media -->
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/anandra.kontraktor/" target="_blank" class="w-10 h-10 rounded-full bg-gray-900 border border-white/5 flex items-center justify-center hover:bg-brand-500 hover:text-white transition duration-300 text-gray-400">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/6285179944243" target="_blank" class="w-10 h-10 rounded-full bg-gray-900 border border-white/5 flex items-center justify-center hover:bg-brand-500 hover:text-white transition duration-300 text-gray-400">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="font-heading font-bold text-sm text-white tracking-widest uppercase">Navigasi Cepat</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm">
+                        <li><a href="#hero" class="text-gray-400 hover:text-brand-500 transition">Beranda Utama</a></li>
+                        <li><a href="#tentang" class="text-gray-400 hover:text-brand-500 transition">Tentang Kami</a></li>
+                        <li><a href="#layanan" class="text-gray-400 hover:text-brand-500 transition">Layanan Jasa</a></li>
+                        <li><a href="#portofolio" class="text-gray-400 hover:text-brand-500 transition">Portofolio Karya</a></li>
+                        <li><a href="#kalkulator" class="text-gray-400 hover:text-brand-500 transition">Kalkulator Biaya</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal / Badges -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="font-heading font-bold text-sm text-white tracking-widest uppercase">Keamanan & Sertifikasi</h4>
+                    <p class="text-xs text-gray-400">Pekerjaan dilakukan secara teliti di bawah koordinasi tim teknik sipil terpercaya serta standar keselamatan kerja tingkat tinggi.</p>
+                    <div class="flex flex-wrap gap-2.5 pt-2">
+                        <span class="inline-block bg-gray-900 border border-white/5 rounded px-2.5 py-1 text-[10px] text-gray-400 font-semibold uppercase">IAI Standard Layouts</span>
+                        <span class="inline-block bg-gray-900 border border-white/5 rounded px-2.5 py-1 text-[10px] text-gray-400 font-semibold uppercase">SNI Certified Material</span>
+                        <span class="inline-block bg-gray-900 border border-white/5 rounded px-2.5 py-1 text-[10px] text-gray-400 font-semibold uppercase">K3 Safety Compliance</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright and legal -->
+            <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <span>&copy; 2026 PT. Anandra Karya Cipta. Hak Cipta Dilindungi Undang-Undang.</span>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:underline">Kebijakan Privasi</a>
+                    <a href="#" class="hover:underline">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Success Modal (Replaces unsafe window alerts) -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 hidden">
+        <div class="bg-dark-900 border border-white/10 p-8 rounded-3xl max-w-md w-full text-center space-y-6 transform scale-95 opacity-0 transition-all duration-300" id="success-modal-content">
+            <div class="w-16 h-16 bg-brand-500/10 text-brand-500 rounded-full flex items-center justify-center text-3xl mx-auto shadow-lg shadow-brand-500/10">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="space-y-2">
+                <h3 class="font-heading font-extrabold text-xl text-white">Formulir Terkirim Berhasil!</h3>
+                <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" id="success-modal-message">
+                    Rincian data penawaran Anda telah terekam di sistem email PT Anandra Karya Cipta. Silakan klik tombol di bawah untuk melanjutkan obrolan langsung via WhatsApp demi proses konsultasi instan yang lebih cepat.
+                </p>
+            </div>
+            <div class="flex flex-col gap-3">
+                <button onclick="redirectToWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition shadow-lg text-sm flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Hubungi via WhatsApp Sekarang
+                </button>
+                <button onclick="closeSuccessModalOnly()" class="w-full bg-white/5 hover:bg-white/10 text-gray-400 font-semibold py-2 rounded-xl text-xs transition">
+                    Selesai & Tutup Jendela
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Toast Notification -->
+    <div id="error-toast" class="fixed bottom-6 right-6 z-50 bg-red-600 text-white py-3.5 px-6 rounded-xl shadow-2xl flex items-center gap-3 border border-red-500/30 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <i class="fa-solid fa-circle-exclamation text-lg"></i>
+        <span class="text-xs sm:text-sm font-semibold" id="error-toast-text">Gagal memproses pengiriman. Silakan coba kembali.</span>
+    </div>
+
+    <!-- Scripts for Interactivity -->
+    <script>
+        // 1. Navbar shrink effect on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-3', 'shadow-2xl');
+                navbar.classList.remove('py-0');
+            } else {
+                navbar.classList.remove('py-3', 'shadow-2xl');
+            }
+        });
+
+        // 2. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // 3. Portfolio Filter Logic
+        function filterPortfolio(category) {
+            const tabs = document.querySelectorAll('.portfolio-tab');
+            tabs.forEach(tab => {
+                if (tab.getAttribute('data-target') === category) {
+                    tab.classList.remove('text-gray-400', 'hover:text-white');
+                    tab.classList.add('bg-brand-500', 'text-white');
+                } else {
+                    tab.classList.remove('bg-brand-500', 'text-white');
+                    tab.classList.add('text-gray-400', 'hover:text-white');
+                }
+            });
+
+            const items = document.querySelectorAll('.portfolio-item');
+            items.forEach(item => {
+                const itemCategory = item.getAttribute('data-category');
+                if (category === 'semua' || itemCategory === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        // 4. Interactive Cost Calculator Logic
+        function updateAreaText(val) {
+            document.getElementById('area-val-badge').innerText = val + " m²";
+            calculateCost();
+        }
+
+        function calculateCost() {
+            let baseRate = 0;
+            const projectType = document.querySelector('input[name="project_type"]:checked').value;
+            const quality = document.querySelector('input[name="material_quality"]:checked').value;
+            const area = parseInt(document.getElementById('building-area').value);
+            const floors = parseInt(document.getElementById('building-floors').value);
+
+            if (projectType === 'baru') {
+                if (quality === 'standar') baseRate = 3500000;
+                else if (quality === 'premium') baseRate = 4500000;
+                else if (quality === 'luxury') baseRate = 6500000;
+            } else if (projectType === 'renovasi') {
+                if (quality === 'standar') baseRate = 2000000;
+                else if (quality === 'premium') baseRate = 3000000;
+                else if (quality === 'luxury') baseRate = 4500000;
+            } else if (projectType === 'interior') {
+                if (quality === 'standar') baseRate = 1800000;
+                else if (quality === 'premium') baseRate = 2800000;
+                else if (quality === 'luxury') baseRate = 4000000;
+            }
+
+            let floorMultiplier = 1;
+            if (floors === 2) floorMultiplier = 1.8;
+            else if (floors === 3) floorMultiplier = 2.6;
+            else if (floors === 4) floorMultiplier = 3.4;
+
+            let totalCost = Math.round(baseRate * area * floorMultiplier);
+
+            const structureCost = Math.round(totalCost * 0.40);
+            const finishingCost = Math.round(totalCost * 0.35);
+            const meCost = Math.round(totalCost * 0.15);
+            const designCost = Math.round(totalCost * 0.10);
+
+            document.getElementById('total-cost-display').innerText = formatIDR(totalCost);
+            document.getElementById('structure-cost-display').innerText = formatIDR(structureCost);
+            document.getElementById('finishing-cost-display').innerText = formatIDR(finishingCost);
+            document.getElementById('me-cost-display').innerText = formatIDR(meCost);
+            document.getElementById('design-cost-display').innerText = formatIDR(designCost);
+        }
+
+        function formatIDR(number) {
+            return "Rp " + number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+        // 5. Form Submission with Web3Forms & WA Backup
+        let pendingWaUrl = "";
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const formOverlay = document.getElementById('form-loading-overlay');
+            formOverlay.classList.remove('hidden');
+
+            const name = document.getElementById('contact-name').value;
+            const phone = document.getElementById('contact-phone').value;
+            const service = document.getElementById('contact-service').value;
+            const budget = document.getElementById('contact-budget').value;
+            const message = document.getElementById('contact-message').value;
+
+            // WhatsApp Message Formatting
+            const waMessage = `Halo PT Anandra Karya Cipta,%0A%0ASaya ingin berkonsultasi mengenai pembangunan proyek.%0A%0A*Nama:* ${name}%0A*No. WhatsApp:* ${phone}%0A*Jenis Pekerjaan:* ${service}%0A*Estimasi Budget:* ${budget}%0A*Rincian Rencana:* ${message}`;
+            pendingWaUrl = `https://wa.me/6285179944243?text=${waMessage}`;
+
+            // Prepare AJAX Data for Web3Forms
+            const form = document.getElementById('contact-form');
+            const formData = new FormData(form);
+
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                formOverlay.classList.add('hidden');
+                if (data.success) {
+                    showSuccessModal();
+                    form.reset();
+                } else {
+                    showError("Web3Forms Error: " + data.message);
+                }
+            })
+            .catch(error => {
+                formOverlay.classList.add('hidden');
+                showError("Gagal terhubung ke server. Silakan hubungi WA kami secara langsung.");
+            });
+        }
+
+        // 6. Custom Success Modal Handlers
+        function showSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            const content = document.getElementById('success-modal-content');
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                content.classList.remove('scale-95', 'opacity-0');
+                content.classList.add('scale-100', 'opacity-100');
+            }, 50);
+        }
+
+        function redirectToWhatsApp() {
+            if (pendingWaUrl) {
+                window.open(pendingWaUrl, '_blank');
+            }
+            closeSuccessModalOnly();
+        }
+
+        function closeSuccessModalOnly() {
+            const modal = document.getElementById('success-modal');
+            const content = document.getElementById('success-modal-content');
+            
+            content.classList.remove('scale-100', 'opacity-100');
+            content.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Error Toast Alert System
+        function showError(message) {
+            const toast = document.getElementById('error-toast');
+            const toastText = document.getElementById('error-toast-text');
+            toastText.innerText = message;
+            
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 5000);
+        }
+
+        // Initial setup on window load
+        window.onload = function() {
+            calculateCost();
+        }
+    </script>
+</body>
+</html>
+```
+````eof
+
+### Deskripsi Perubahan:
+1. **Pembaruan Visual Eksterior**: Latar belakang utama *Hero Section* dan kartu pertama *Portofolio* kini menampilkan visual bangunan minimalis modern tropis dari foto asli link Anda (`10fc5ca3-9623-4eed-8bd3-088610a0c6ef.jpeg`).
+2. **Featured Project & Interior Modern**: Bagian proyek sorotan menggunakan tips membangun rumah modern (`Tips-Membangun-Rumah-Minimalis...webp`). Galeri arsitektur interior menggunakan desain ruang tamu estetik minimalis (`isi-rumah-minimalis-cover.jpeg`).
+3. **Penyesuaian Info Perusahaan**: Logo, nama brand, hak cipta footer, deskripsi deskriptif, dan template isian formulir konsultasi telah diubah ke **PT Anandra Karya Cipta (Anandra Kontraktor)**.
+4. **Keandalan Web3Forms Form Submission**: 
+   * Mengintegrasikan access key `45cd835d-7257-4d26-bb31-8d5fd80c7793`.
+   * Formulir mengirimkan data secara asinkron (*AJAX*) tanpa me-refresh halaman web, didukung overlay loading bar interaktif yang estetik.
+   * Tombol *Success Modal* setelah formulir terkirim juga otomatis menyimpan navigasi isian agar pengguna bisa melanjutkan percakapan melalui WhatsApp yang berisikan rincian data proyek yang baru saja diketik.
+5. **Aksesibilitas Lokasi & Kontak**:
+   * Tombol peta terhubung langsung ke link resmi: `https://maps.app.goo.gl/aFaSbRRwfqXqi43q7`.
+   * Layanan pesan cepat ke nomor baru: `085179944243` dan Instagram `@anandra.kontraktor`.
